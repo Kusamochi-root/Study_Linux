@@ -8,4 +8,4 @@ This repository is to track my Linux learning progress.
 
 ##Environment
 - **OS**:WSL2
-- **
+- **Language**: Python
